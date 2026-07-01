@@ -1,0 +1,26 @@
+{
+  "name": "ccaf-research-agents",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CCA-F Scenario 3 teaching demo — a real coordinator-subagent research system with a live delegation tree.",
+  "scripts": {
+    "server": "node --env-file=.env server/server.js",
+    "web": "vite",
+    "dev": "concurrently -n server,web -c yellow,cyan \"npm run server\" \"npm run web\"",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.1",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.2",
+    "vite": "^5.4.0"
+  }
+}
